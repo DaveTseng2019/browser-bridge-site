@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Browser Bridge</title>
+<style>
+  :root { color-scheme: only light; }
+  body { margin: 0; background: #fff; color: #1f2328; font: 16px/1.7 "Microsoft JhengHei", "Segoe UI", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  h2 { font-size: 20px; margin: 32px 0 8px; border-bottom: 1px solid #d0d7de; padding-bottom: 4px; }
+  code { background: #f6f8fa; padding: 1px 5px; border-radius: 4px; font-size: 16px; }
+  .lead { color: #57606a; margin: 0 0 16px; }
+</style>
+</head>
+<body>
+<main>
+<h1>Claude Browser Bridge</h1>
+<p class="lead">讓你電腦上的本機工具，使用瀏覽器的書籤與已允許網站的頁面文字。<br>
+Lets local tools on your own PC use browser bookmarks and the text of pages on sites you allow.</p>
+
+<h2>它做什麼</h2>
+<ul>
+  <li>這是 Edge 與 Chrome 的擴充功能。它透過 Native Messaging 連到你自己電腦上的 host 程式。</li>
+  <li>本機的命令列工具可以讀取、搜尋與整理書籤。</li>
+  <li>本機工具可以讀取你「逐一允許」的網站的頁面文字。沒有允許的網站，擴充功能不會讀取。</li>
+  <li>可以把瀏覽器裡開著的文章轉成 Kindle 的 AZW3 檔（中文直排）。</li>
+  <li>已允許的網站清單可以備份。備份位置是你電腦上的資料夾，也可以選擇備份到你自己的 Google Drive。</li>
+</ul>
+
+<h2>它不做什麼</h2>
+<ul>
+  <li>作者沒有伺服器。擴充功能不會把你的資料傳給作者。</li>
+  <li>它不會在頁面上點擊、輸入或送出任何內容。</li>
+  <li>它不讀取你在表單欄位輸入的值。</li>
+</ul>
+
+<h2>Google Drive 備份（選用）</h2>
+<p>你可以在 popup 按「連結 Google Drive（OAuth）」。擴充功能只會取得 <code>drive.file</code> 權限，只能存取它自己建立的檔案。
+它只存一個檔案，內容是已允許網站的清單。細節請看隱私權政策。</p>
+
+<h2>隱私權政策</h2>
+<p><a href="privacy.html">Privacy policy（隱私權政策）</a></p>
+
+<h2>聯絡</h2>
+<p><a href="mailto:dave@micasa.tw">dave@micasa.tw</a></p>
+</main>
+</body>
+</html>
